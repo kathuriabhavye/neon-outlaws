@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#08090d" />
+<meta name="description" content="Explore the neon coast of Solara Bay in Neon Outlaws, an original open-world gaming frontend and fictional fan project." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Neon Outlaws | Welcome to Solara Bay" />
+<meta property="og:description" content="A city that shines brightest after dark. Explore the world of Neon Outlaws." />
+<meta property="og:image" content="/art/hero.webp" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<script>
+  if (location.pathname === '/') {
+    const hero = document.createElement('link')
+    hero.rel = 'preload'
+    hero.as = 'image'
+    hero.href = '/art/hero.webp'
+    hero.fetchPriority = 'high'
+    document.head.append(hero)
+  }
+</script>
+<title>Neon Outlaws | Welcome to Solara Bay</title>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
