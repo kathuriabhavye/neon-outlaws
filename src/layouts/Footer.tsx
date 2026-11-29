@@ -1,6 +1,7 @@
 import { FormEvent } from 'react'
 import { ArrowUp, Github, Instagram, Youtube } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { scrollToTop } from '../animations/scroll'
 import { navigation } from '../data/navigation'
 import { useGame } from '../context/game'
 import { Eyebrow } from '../components/ui'
@@ -78,20 +79,13 @@ export default function Footer() {
             <Link to="/privacy">Privacy</Link>
             <Link to="/terms">Terms</Link>
             <button
-              className="icon-button"
-              title="Back to top"
-              aria-label="Back to top"
-              onClick={() =>
-                window.scrollTo({
-                  top: 0,
-                  behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                    ? 'instant'
-                    : 'smooth',
-                })
-              }
-            >
-              <ArrowUp size={17} />
-            </button>
+  className="icon-button"
+  title="Back to top"
+  aria-label="Back to top"
+  onClick={scrollToTop}
+>
+  <ArrowUp size={17} />
+</button>
           </div>
         </div>
       </div>
