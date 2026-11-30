@@ -377,3 +377,6 @@ test('responsive widths and motion-enabled intro and scroll', async ({ page, isM
   await page.getByRole('button', { name: 'Back to top' }).click()
   await expect.poll(() => page.evaluate(() => Math.round(window.scrollY))).toBe(0)
 })
+test('temporary CI deployment protection test', async () => {
+  expect(1).toBe(2)
+})
